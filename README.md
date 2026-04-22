@@ -3,6 +3,8 @@
 Gdrive:https://drive.google.com/file/d/1dR5MmqZqpku7SnIpFtWe5BLIFZZGEglY/view?usp=sharing
 
 colab:  https://colab.research.google.com/drive/1v0LgGwZX5-TWpdQSiMetKd_T8-XLR0tO?usp=sharing
+
+
 This notebook presents a comprehensive AI-powered system designed to provide holistic health insights and recommendations. It integrates several modules:
 
 1.  **Health Score Prediction**: A model to assess overall health based on various lifestyle and physiological indicators.
